@@ -1,0 +1,34 @@
+{
+  "name": "review",
+  "intent": "review",
+  "description": "Client or director review stills and playblasts at full resolution. Light paths are identical to the final preset, so the approved brightness is the delivered one.",
+  "cycles": {
+    "samples": 512,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.03,
+    "adaptive_min_samples": 0,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "denoising_prefilter": "ACCURATE",
+    "denoising_quality": "BALANCED",
+    "max_bounces": 12,
+    "diffuse_bounces": 4,
+    "glossy_bounces": 8,
+    "transmission_bounces": 12,
+    "volume_bounces": 0,
+    "transparent_max_bounces": 8,
+    "sample_clamp_direct": 0.0,
+    "sample_clamp_indirect": 10.0,
+    "blur_glossy": 1.0,
+    "caustics_reflective": true,
+    "caustics_refractive": true,
+    "light_sampling_threshold": 0.01,
+    "use_light_tree": true,
+    "use_fast_gi": false,
+    "use_animated_seed": true
+  },
+  "render": {
+    "resolution_percentage": 100
+  }
+}

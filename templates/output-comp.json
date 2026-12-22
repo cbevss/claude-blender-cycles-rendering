@@ -1,0 +1,15 @@
+{
+  "name": "comp",
+  "description": "Multilayer EXR for compositing: light passes that rebuild the beauty, mattes, depth and the denoising data.",
+  "passes": [
+    "z", "position", "normal",
+    "diffuse_direct", "diffuse_indirect", "diffuse_color",
+    "glossy_direct", "glossy_indirect", "glossy_color",
+    "transmission_direct", "transmission_indirect", "transmission_color",
+    "volume_direct", "volume_indirect", "emit", "environment",
+    "denoising_data"
+  ],
+  "cryptomatte": ["object", "material"],
+  "cryptomatte_levels": 6,
+  "output": {"format": "OPEN_EXR_MULTILAYER", "color_depth": "16", "codec": "ZIP"}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "mattes",
+  "description": "Small delivery EXR for a grade that only needs isolation mattes and depth.",
+  "passes": ["z"],
+  "cryptomatte": ["object", "material"],
+  "output": {"format": "OPEN_EXR_MULTILAYER", "color_depth": "16", "codec": "ZIP"}
+}

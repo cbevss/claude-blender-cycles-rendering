@@ -1,0 +1,6 @@
+[
+  {"label": "transmission-2", "set": {"cycles.transmission_bounces": 2}},
+  {"label": "transmission-4", "set": {"cycles.transmission_bounces": 4}},
+  {"label": "transmission-6", "set": {"cycles.transmission_bounces": 6}},
+  {"label": "transmission-8", "set": {"cycles.transmission_bounces": 8}}
+]

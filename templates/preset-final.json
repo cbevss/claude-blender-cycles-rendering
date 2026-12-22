@@ -1,0 +1,41 @@
+{
+  "name": "final",
+  "intent": "final",
+  "description": "Delivery quality. The noise threshold controls cost; the sample cap is only a safety net.",
+  "cycles": {
+    "samples": 2048,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.01,
+    "adaptive_min_samples": 0,
+    "time_limit": 0.0,
+    "use_sample_subset": false,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "denoising_prefilter": "ACCURATE",
+    "denoising_quality": "HIGH",
+    "max_bounces": 12,
+    "diffuse_bounces": 4,
+    "glossy_bounces": 8,
+    "transmission_bounces": 12,
+    "volume_bounces": 0,
+    "transparent_max_bounces": 8,
+    "sample_clamp_direct": 0.0,
+    "sample_clamp_indirect": 10.0,
+    "blur_glossy": 1.0,
+    "caustics_reflective": true,
+    "caustics_refractive": true,
+    "light_sampling_threshold": 0.01,
+    "use_light_tree": true,
+    "use_animated_seed": true,
+    "pixel_filter_type": "BLACKMAN_HARRIS",
+    "filter_width": 1.5,
+    "use_fast_gi": false
+  },
+  "render": {
+    "resolution_percentage": 100,
+    "use_border": false,
+    "use_persistent_data": true,
+    "use_simplify": false
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "beauty",
+  "description": "Display-referred PNG with the view transform baked in, for review and edit.",
+  "passes": [],
+  "cryptomatte": [],
+  "output": {"format": "PNG", "color_depth": "16"}
+}

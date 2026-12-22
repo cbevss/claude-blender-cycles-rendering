@@ -1,0 +1,10 @@
+[
+  {"label": "clamp-off", "set": {"cycles.sample_clamp_indirect": 0.0}},
+  {"label": "clamp-1", "set": {"cycles.sample_clamp_indirect": 1.0}},
+  {"label": "clamp-direct-10", "set": {"cycles.sample_clamp_direct": 10.0}},
+  {"label": "glossy-filter-off", "set": {"cycles.blur_glossy": 0.0}},
+  {"label": "transmission-2", "set": {"cycles.transmission_bounces": 2}},
+  {"label": "bounces-4", "set": {"cycles.max_bounces": 4, "cycles.transmission_bounces": 4}},
+  {"label": "no-caustics", "set": {"cycles.caustics_reflective": false, "cycles.caustics_refractive": false}},
+  {"label": "guiding", "set": {"cycles.use_guiding": true}}
+]

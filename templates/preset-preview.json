@@ -1,0 +1,28 @@
+{
+  "name": "preview",
+  "intent": "preview",
+  "description": "Framing, lighting direction and timing checks. Half resolution, loose threshold, fast denoise. Bounces stay high enough that glass keeps its brightness.",
+  "cycles": {
+    "samples": 128,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.1,
+    "adaptive_min_samples": 0,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "denoising_prefilter": "FAST",
+    "denoising_quality": "FAST",
+    "max_bounces": 8,
+    "diffuse_bounces": 2,
+    "glossy_bounces": 4,
+    "transmission_bounces": 8,
+    "volume_bounces": 0,
+    "transparent_max_bounces": 8,
+    "sample_clamp_direct": 0.0,
+    "sample_clamp_indirect": 10.0,
+    "blur_glossy": 1.0
+  },
+  "render": {
+    "resolution_percentage": 50
+  }
+}
